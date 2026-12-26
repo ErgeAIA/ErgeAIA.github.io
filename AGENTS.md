@@ -29,7 +29,7 @@ GitHub Pages 用户主站（user site），服务于 `https://ergeaia.github.io/
 2. **与 profile 主页无关**：special 仓库 `ErgeAIA/ErgeAIA` 渲染 GitHub 个人主页 README，与本站互不影响，不要在其中找本站内容。
 3. **路线乙预留**：未来博客模块 Astro 化后，本文件"项目性质/命令表"MUST 同步更新（新增构建命令与 Actions）。
 4. **公开仓库不写本地路径**：本仓库连同本文件是公开的，MUST NOT 出现盘符、用户名或本地目录结构；需要指代用户本地项目时只写**项目名**（如「ThemeVault」「Capability Vault」），本地路径、查色命令、抓图命令等操作性细节一律留在 Agent 记忆里。
-5. **页面手写数字的口径**：index.html 无构建系统，数字为手写静态值（不像 profile 主页有 shields.io 实时查询），MUST 在本条登记口径与更新时间，改动数字时同步更新本条。2026-09-12 口径：宝库区"2600+ 位读者" = 公众号后台 2607 取整模糊化；"46+ 预设 Agent""4 个已发布 Agent 技能"来自 AI Vault 当前版本能力。前车之鉴：关于我区块曾手写"878+ 桌面软件下载"，与 ErgeMD 实际总下载（GitHub API 实测 511）严重失真，2026-09-12 已随数据卡改版移除——新增人气/下载类数字前先确认其经得起实时核对，宁可不展示。
+5. **页面手写数字的口径**：index.html 无构建系统，数字为手写静态值（不像 profile 主页有 shields.io 实时查询），MUST 在本条登记口径与更新时间，改动数字时同步更新本条。2026-12-26 口径：宝库区"2600+ 位读者" = 公众号后台 2607 取整模糊化；"46+ 预设 Agent""4 个已发布 Agent 技能"来自 AI Vault 当前版本能力。前车之鉴：关于我区块曾手写"878+ 桌面软件下载"，与 ErgeMD 实际总下载（GitHub API 实测 511）严重失真，2026-09-12 已随数据卡改版移除——新增人气/下载类数字前先确认其经得起实时核对，宁可不展示。
 6. **色板与字体声部的权威源是用户的主题仓库 ThemeVault**（指代本地项目只写项目名，本文件公开可见）：
    - 颜色 = erge 家族 `#001 dark` / `#002 light`，已全量 token 化到 `:root` 与 `[data-theme="light"]`。新增颜色 MUST 走令牌，MUST NOT 硬编码 hex/rgba——**含 JS 里的内联 `style.background`**，内联样式优先级高于 CSS 变量，会击穿主题（已踩过：header 滚动态曾内联写死深色，浅色主题下留一块深底）。
    - 字体 = ember `#006` 登记的声部（`fontStyle: display-mono`，fonts 含 IBM Plex Mono）。本站按该登记拆成**两声部同族**：大标题（hero / 区块标题 / 页脚品牌 / follow 标题 / 入口卡名称）用 **IBM Plex Serif + Noto Serif SC 900**，技术层（导航品牌 / 卡片标题 / 分组标签 / 日期与计数）用 **IBM Plex Mono**——同属 IBM Plex 超级家族，一种人格两种字面。**MUST NOT 从别的产品站抄声部**（aivault-site 的 DM Serif Display + 霞鹜文楷 是产品站选择，不代表品牌门户）；Space Grotesk 已于 2026-10-21 撤除（检测器判为 AI 界面趋同字体）。

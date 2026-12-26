@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#1A1714">
+<meta name="theme-color" content="#16120E">
 <script>
   /* 在样式生效前定主题：localStorage 优先，其次跟随系统；避免刷新时闪另一套色 */
   (function () {
@@ -67,24 +67,24 @@
                  --accent-primary=accent（填充/边框/焦点）  --accent-text=可读写在背景上的强调色
        阴影/scrim/星云/星点属 vault 的 derivedOptional 层，按同族色推导，不新造品牌色。 */
     color-scheme: dark;
-    --bg-primary: #1A1714;
+    --bg-primary: #16120E;
     --bg-secondary: #241F1B;
     --bg-card: #2C2620;
-    --text-primary: #F3EDE7;
-    --text-secondary: #C9C2B8;
-    --text-muted: #858079;
+    --text-primary: #EDE4D8;
+    --text-secondary: #C0B7A9;
+    --text-muted: #A39D93;
     --accent-primary: #F2570F;
-    --accent-secondary: #FF7A3D;
-    --accent-text: #FF7A3D;
-    --accent-strong-text: #F3EDE7;
+    --accent-secondary: #FFB380;
+    --accent-text: #FFB380;
+    --accent-strong-text: #EDE4D8;
     --accent-foreground: #171614;
     --border: #3A342D;
     --border-light: #4A4339;
     --hairline: #2E2823;
-    --bg-hero: #1A1714;
-    --scrim: rgba(26, 23, 20, 0.8);
-    --scrim-solid: rgba(26, 23, 20, 0.97);
-    --gradient-warm: linear-gradient(135deg, #FF7A3D 0%, #F2570F 100%);
+    --bg-hero: #16120E;
+    --scrim: rgba(22, 18, 14, 0.8);
+    --scrim-solid: rgba(22, 18, 14, 0.97);
+    --gradient-warm: linear-gradient(135deg, #FFB380 0%, #F2570F 100%);
     --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.42);
     --shadow-lift: 0 16px 48px rgba(0, 0, 0, 0.5);
     --shadow-raise: 0 10px 28px rgba(0, 0, 0, 0.4);
@@ -121,7 +121,7 @@
     --text-secondary: #55524C;
     --text-muted: #706E69;
     --accent-primary: #FF6A2B;
-    --accent-secondary: #F07A3D;
+    --accent-secondary: #8C3A12;
     --accent-text: #B84A14;
     --accent-strong-text: #9E3A08;
     --accent-foreground: #171614;
@@ -1545,7 +1545,7 @@
     function sync() {
       var light = root.getAttribute('data-theme') === 'light';
       if (btn) btn.setAttribute('aria-label', light ? '切换到深色主题' : '切换到明亮主题');
-      if (meta) meta.setAttribute('content', light ? '#FAF1E9' : '#1A1714');
+      if (meta) meta.setAttribute('content', light ? '#FAF1E9' : '#16120E');
       document.dispatchEvent(new CustomEvent('ergeaia:theme'));
     }
     sync();
